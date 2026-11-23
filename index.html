@@ -1,39 +1,81 @@
-<p>Privacy Policy — Eva Cycle</p>
-<pre><code>Publish this at a public URL (GitHub Pages, Notion, Carrd) and paste that URL into App Store Connect. <span class="hljs-keyword">Replace</span> the bracketed placeholders <span class="hljs-keyword">before</span> publishing.
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Eva Cycle — Privacy Policy</title>
+<style>
+  :root { --text: #2b2326; --muted: #6b5a60; --accent: #b5566f; --bg: #fbf7f6; --rule: #ead9de; }
+  @media (prefers-color-scheme: dark) {
+    :root { --text: #f3e8eb; --muted: #c9b4bb; --accent: #f2a9be; --bg: #141012; --rule: #3a2c31; }
+  }
+  body { margin: 0; background: var(--bg); color: var(--text);
+         font: 16px/1.6 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; }
+  main { max-width: 720px; margin: 0 auto; padding: 32px 16px 64px; }
+  h1 { font-size: 1.9rem; margin: 0 0 4px; }
+  h2 { font-size: 1.2rem; margin: 32px 0 8px; color: var(--accent); }
+  .updated { color: var(--muted); margin: 0 0 24px; }
+  .summary { border-left: 4px solid var(--accent); padding: 4px 16px; margin: 0 0 8px; }
+  ul { padding-left: 1.2rem; }
+  a { color: var(--accent); }
+  footer { margin-top: 48px; padding-top: 16px; border-top: 1px solid var(--rule); color: var(--muted); font-size: .9rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy for Eva Cycle</h1>
+<p class="updated">Last updated: 23 November 2026</p>
 
-<span class="hljs-comment">---</span>
-Privacy <span class="hljs-keyword">Policy</span> <span class="hljs-keyword">for</span> Eva <span class="hljs-keyword">Cycle</span>
+<p class="summary">Eva Cycle does not collect, transmit, or store your personal information on any server. There are no accounts, no cloud sync, and no analytics. Everything you record stays encrypted on your device. We, the developers, cannot see your data, and neither can anyone else.</p>
 
-<span class="hljs-keyword">Last</span> <span class="hljs-keyword">updated</span>: <span class="hljs-number">6</span> August <span class="hljs-number">2026</span>
+<h2>1. Who we are</h2>
+<p>Eva Cycle (“the app”) is developed and published by SSG Team (“we”, “us”). You can contact us at <a href="mailto:sang89vh@icloud.com">sang89vh@icloud.com</a>.</p>
 
-Summary
+<h2>2. What data the app stores</h2>
+<p>Eva Cycle stores the following only on your device:</p>
+<ul>
+  <li><strong>Cycle records</strong>: period start and end dates, and calculated cycle lengths.</li>
+  <li><strong>Daily entries</strong>: menstrual flow intensity, mood, cervical mucus observations, basal body temperature, pain level, free-form notes, and, if you explicitly enable it, intercourse and protection status.</li>
+  <li><strong>Appointments</strong> you add, with their reminders.</li>
+  <li><strong>Preferences</strong>: your average cycle and period length, chosen language and appearance, reminder settings, and whether the biometric lock is enabled.</li>
+  <li><strong>Purchase status</strong>: a single flag recording whether you have bought the lifetime unlock.</li>
+</ul>
+<p>We never receive any of this. It is not uploaded, backed up to our servers, or shared with third parties, because no such servers exist.</p>
 
-Eva <span class="hljs-keyword">Cycle</span> does <span class="hljs-keyword">not</span> <span class="hljs-keyword">collect</span>, transmit, <span class="hljs-keyword">or</span> <span class="hljs-keyword">store</span> your personal information <span class="hljs-keyword">on</span> <span class="hljs-keyword">any</span> server. There <span class="hljs-keyword">are</span> <span class="hljs-keyword">no</span> accounts, <span class="hljs-keyword">no</span> cloud <span class="hljs-keyword">sync</span>, <span class="hljs-keyword">and</span> <span class="hljs-keyword">no</span> analytics. Everything you <span class="hljs-built_in">record</span> stays encrypted <span class="hljs-keyword">on</span> your device. We
-— the developers — cannot see your <span class="hljs-keyword">data</span>, <span class="hljs-keyword">and</span> neither can anyone else.
+<h2>3. How your data is protected</h2>
+<ul>
+  <li><strong>Encryption at rest.</strong> All data is stored in a SQLCipher database encrypted with AES-256.</li>
+  <li><strong>Device-bound key.</strong> The encryption key is generated on your device and held in the iOS Keychain (Android Keystore on Android). It is not included in device backups and cannot be extracted or transferred to another device. The database itself is excluded from iCloud backups.</li>
+  <li><strong>Biometric lock.</strong> You may optionally require Face ID or Touch ID before the app will open.</li>
+  <li><strong>Emergency erase.</strong> A single control in Settings permanently deletes all data and destroys the encryption key. This action cannot be undone.</li>
+</ul>
 
-<span class="hljs-number">1.</span> Who we <span class="hljs-keyword">are</span>
+<h2>4. Network activity</h2>
+<p>Eva Cycle makes no network requests to transmit your health data, ever. The app has no analytics SDK, no advertising SDK, no crash reporting, and no telemetry. On Android it does not even request the Internet permission. Purchases are handled entirely by Apple or Google; we receive no payment details.</p>
 
-Eva <span class="hljs-keyword">Cycle</span> (<span class="hljs-string">"the app"</span>) <span class="hljs-keyword">is</span> developed <span class="hljs-keyword">and</span> published <span class="hljs-keyword">by</span> [Your legal <span class="hljs-keyword">name</span> <span class="hljs-keyword">or</span> company <span class="hljs-keyword">name</span>] (<span class="hljs-string">"we"</span>, <span class="hljs-string">"us"</span>). You can contact us <span class="hljs-keyword">at</span> [sang89vh@icloud.com].
+<h2>5. Backups you create</h2>
+<p>You can export an encrypted backup file protected by a passphrase you choose. The file leaves your device only if you send it somewhere yourself, using your device’s share sheet or file picker. We never receive it.</p>
 
-<span class="hljs-number">2.</span> What <span class="hljs-keyword">data</span> the app stores
+<h2>6. Apple Watch</h2>
+<p>If you turn on <em>Show on Apple Watch</em> in Settings, Eva Cycle copies your period dates (the start of your current cycle, your predicted next period and its likely range) to your own paired Apple Watch over Apple’s direct iPhone-to-watch connection. Nothing else is copied: no symptoms, notes, temperatures or fertility estimates.</p>
+<p>The copy is never sent to us or anyone else. It is deleted when you turn the setting off or erase your data, and it deletes itself at the latest 60 days after your iPhone last updated it. Period entries you make on the watch go only to your iPhone. The setting is off until you turn it on.</p>
 
-Eva <span class="hljs-keyword">Cycle</span> stores the <span class="hljs-keyword">following</span> <span class="hljs-keyword">only</span> <span class="hljs-keyword">on</span> your device:
+<h2>7. On-device assistant</h2>
+<p>Where your device supports it and you switch it on, the optional assistant runs entirely on your device using the operating system’s built-in model. Your questions and data are not sent anywhere.</p>
 
-- <span class="hljs-keyword">Cycle</span> <span class="hljs-keyword">records</span> — <span class="hljs-keyword">period</span> <span class="hljs-keyword">start</span> <span class="hljs-keyword">and</span> <span class="hljs-keyword">end</span> dates, <span class="hljs-keyword">and</span> calculated <span class="hljs-keyword">cycle</span> lengths.
-- Daily entries — menstrual flow intensity, mood, cervical mucus observations, basal <span class="hljs-keyword">body</span> temperature, pain <span class="hljs-keyword">level</span>, free-<span class="hljs-keyword">form</span> notes, <span class="hljs-keyword">and</span>, <span class="hljs-keyword">if</span> you explicitly <span class="hljs-keyword">enable</span> it, intercourse <span class="hljs-keyword">and</span> <span class="hljs-keyword">protection</span> status.
-- Preferences — your average <span class="hljs-keyword">cycle</span> <span class="hljs-keyword">and</span> <span class="hljs-keyword">period</span> <span class="hljs-keyword">length</span>, chosen <span class="hljs-keyword">language</span>, reminder <span class="hljs-keyword">settings</span>, <span class="hljs-keyword">and</span> whether the biometric <span class="hljs-keyword">lock</span> <span class="hljs-keyword">is</span> enabled.
-- Purchase <span class="hljs-keyword">status</span> — a single flag recording whether you have bought the lifetime unlock.
+<h2>8. Children</h2>
+<p>Eva Cycle is not directed at children under 13 and does not knowingly collect any information from anyone, including children.</p>
 
-We <span class="hljs-keyword">never</span> receive <span class="hljs-keyword">any</span> <span class="hljs-keyword">of</span> this. It <span class="hljs-keyword">is</span> <span class="hljs-keyword">not</span> uploaded, backed up <span class="hljs-keyword">to</span> our servers, <span class="hljs-keyword">or</span> <span class="hljs-keyword">shared</span> <span class="hljs-keyword">with</span> third parties, because <span class="hljs-keyword">no</span> such servers exist.
+<h2>9. Deleting your data</h2>
+<p>Use <em>Erase all data</em> in Settings, or delete the app. Because nothing is stored anywhere else, either removes everything.</p>
 
-<span class="hljs-number">3.</span> How your <span class="hljs-keyword">data</span> <span class="hljs-keyword">is</span> protected
+<h2>10. Changes to this policy</h2>
+<p>If this policy changes, the new version will be posted on this page with a new “Last updated” date.</p>
 
-- Encryption <span class="hljs-keyword">at</span> rest. All <span class="hljs-keyword">data</span> <span class="hljs-keyword">is</span> <span class="hljs-keyword">stored</span> <span class="hljs-keyword">in</span> a SQLCipher <span class="hljs-keyword">database</span> encrypted <span class="hljs-keyword">with</span> AES<span class="hljs-number">-256.</span>
-- Device-<span class="hljs-keyword">bound</span> key. The encryption <span class="hljs-keyword">key</span> <span class="hljs-keyword">is</span> <span class="hljs-keyword">generated</span> <span class="hljs-keyword">on</span> your device <span class="hljs-keyword">and</span> held <span class="hljs-keyword">in</span> the iOS Keychain. It <span class="hljs-keyword">is</span> <span class="hljs-keyword">not</span> included <span class="hljs-keyword">in</span> device backups <span class="hljs-keyword">and</span> cannot be extracted <span class="hljs-keyword">or</span> transferred <span class="hljs-keyword">to</span> another device.
-- Biometric lock. You may <span class="hljs-keyword">optionally</span> require Face <span class="hljs-keyword">ID</span> <span class="hljs-keyword">or</span> Touch <span class="hljs-keyword">ID</span> <span class="hljs-keyword">before</span> the app will open.
-- Emergency erase. A single control <span class="hljs-keyword">in</span> <span class="hljs-keyword">Settings</span> permanently deletes all <span class="hljs-keyword">data</span> <span class="hljs-keyword">and</span> destroys the encryption key. This <span class="hljs-keyword">action</span> cannot be undone.
+<h2>11. Contact</h2>
+<p>Questions about privacy: <a href="mailto:sang89vh@icloud.com">sang89vh@icloud.com</a>, phone +84356054323.</p>
 
-<span class="hljs-number">4.</span> Network activity
-
-Eva <span class="hljs-keyword">Cycle</span> makes <span class="hljs-keyword">no</span> network requests <span class="hljs-keyword">to</span> transmit your health <span class="hljs-keyword">data</span> — ever. The app has <span class="hljs-keyword">no</span> analytics SDK, <span class="hljs-keyword">no</span> advertising SDK, <span class="hljs-keyword">no</span> crash reporting, <span class="hljs-keyword">and</span> <span class="hljs-keyword">no</span> telemetry.
-</code></pre>
+<footer>© 2026 SSG Team</footer>
+</main>
+</body>
+</html>
